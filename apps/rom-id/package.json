@@ -14,7 +14,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "16.1.6",
+    "next": "16.1.7",
     "pg": "^8.13.1",
     "react": "catalog:",
     "react-dom": "catalog:"
